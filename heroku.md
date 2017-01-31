@@ -11,7 +11,7 @@ https://dashboard.heroku.com/apps/raccoon-app-ui-kit/settings
 `heroku login`
 - Add heroku repository to remotes :
 `heroku git:remote -a raccoon-app-ui-kit`
-- Push your code to heroku repository master branch
+- Push to heroku master branch
 `git push heroku yourLocalBranch:master --force`
 
 # How to see logs
