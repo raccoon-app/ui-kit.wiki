@@ -1,4 +1,4 @@
-# url
+# Preview
 https://raccoon-app-ui-kit.herokuapp.com/
 
 # Environment variables can be changed in settings
